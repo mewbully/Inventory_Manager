@@ -8,6 +8,8 @@ An inventory management application built with Next.js, Firebase, and Material-U
 - Increase or decrease the quantity of existing items.
 - Remove items from the inventory when their quantity reaches zero.
 - View a list of all inventory items with their quantities.
+- Record shop purchases with date, supplier, item, unit, quantity, cost, total, and paid/credit status.
+- Increase inventory quantity automatically when a purchase is recorded.
 
 ## Technologies Used
 
@@ -128,6 +130,12 @@ The deployed application is available at: [https://inventory-manager-chi.vercel.
 3. **Decrease Quantity**:
     - Click the "Remove" button next to an item to decrease its quantity by 1.
     - If the quantity reaches 0, the item will be removed from the inventory.
+
+4. **Record a Purchase**:
+    - After logging in, open the **Purchase** tab.
+    - Fill in Date, Supplier, Item Description, Unit, Quantity, Unit Cost, and Paid or Credit.
+    - Total is calculated as Quantity × Unit Cost.
+    - Saving a purchase stores it in Firestore and adds the purchased quantity to the matching inventory item.
 
 ## Issues and Contributions
 

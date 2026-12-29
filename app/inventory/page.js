@@ -5,6 +5,7 @@ import { firestore } from "../../firebase";
 // import { firestore } from "@/firebase";
 import { Box, Button, Modal, Stack, TextField, Typography } from "@mui/material";
 import { collection, deleteDoc, doc, getDoc, getDocs, query, setDoc } from "firebase/firestore";
+import AppNav from "../components/AppNav";
 
 
 export default function Home() {
@@ -79,6 +80,7 @@ export default function Home() {
       backgroundPosition: 'center',
     }}
     >
+      <AppNav />
       <Modal open={open} onClose={handleClose}>
         <Box 
           position="absolute" 
